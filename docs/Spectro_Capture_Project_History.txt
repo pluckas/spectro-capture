@@ -236,7 +236,29 @@ Auto Capture remains in the codebase mainly as:
 
 
 ------------------------------------
-11. Philosophy going forward
+11. Browser interface and SIMBAD (November 2026)
+------------------------------------
+
+Development proceeded from web-monitor through test-harvard-simbad,
+web-system-status and public-readonly. These stages accumulated the
+browser control interface, Harvard SIMBAD lookup improvements, system
+status dashboard and a separate optional read-only listener for external
+observers. The read-only listener does not replace the LAN control interface.
+The Windows baseline at a7b9efb was used successfully on multiple nights
+and subsequently became the basis for the Debian port.
+
+------------------------------------
+12. Migration to Debian (December 2026)
+------------------------------------
+
+The author's observatory migrated from Windows to Debian Linux.
+Development and operational testing now take place under Linux in a
+separate codebase. The Windows repository remains available; future
+Windows improvements may be incorporated, but the author no longer has
+a Windows observatory environment for operational validation.
+
+------------------------------------
+13. Philosophy going forward
 ------------------------------------
 
 The project now follows a few guiding principles:

@@ -14,11 +14,11 @@ over time to solve very specific problems at my observatory.
 
 Current state
 -------------
-The system is actively used and works reliably in real observing runs. 
+This Windows version was used successfully in real observing runs before the observatory migrated to Debian Linux in December 2026. Ongoing development and operational testing now take place under Linux; future Windows changes may not be operationally tested. 
 Core things like slewing, guiding, dome sync, sequencing, and batch runs are stable.
 The code reflects incremental development rather than a clean-sheet design.
 
-What’s solid:
+Established Windows functionality:
 - Camera connect, cooling, exposures
 - Telescope slews via PlaneWave PWI4 HTTP
 - Dome control and sync
@@ -26,6 +26,8 @@ What’s solid:
 - Sequencer for manual work
 - Batch Runner (now the main automation engine)
 - Logging and file handling
+- Optional browser monitoring and control, with a separate read-only view
+  (see WEB_MONITOR.md)
 
 
 Known issues / caveats
@@ -80,7 +82,7 @@ Requirements:
 - ASCOM (camera and dome)
 - PHD2 running
 - PlaneWave PWI4 running and reachable over HTTP
-- Usual Python dependencies (see imports)
+- Python dependencies (see dependencies_list.txt)
 
 Start the app:
 From the project root:

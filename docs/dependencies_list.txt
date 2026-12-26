@@ -4,7 +4,7 @@ Spectro Capture is provided as Python source code and is not currently packaged 
 
 ## Core external Python packages
 
-The main external Python packages used by Spectro Capture are:
+The following is the existing Windows environment package list. Static inspection of the current source confirms direct imports of astropy, astroquery, numpy, Pillow, psutil, pywin32 (win32com/pythoncom), requests and ttkbootstrap. Other listed packages are retained for compatibility with the existing environment; their necessity has not been established by a clean installation test.
 
 - alpyca
 - astropy
@@ -26,3 +26,5 @@ The main external Python packages used by Spectro Capture are:
 
 ```cmd
 pip install alpyca astropy astroquery matplotlib numpy pandas photutils pillow psutil pyserial pywin32 PyYAML requests scipy ttkbootstrap
+
+```

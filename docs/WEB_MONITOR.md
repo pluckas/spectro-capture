@@ -37,7 +37,8 @@ Visitors can open and collapse panels in their own browser. The public view
 includes the same run-log text, including any local paths it contains.
 
 Point a tunnel running on that host at port 8766 only. Port 8765 is the LAN
-control listener. Remove the setting or set it to false and restart Spectro
+control listener. The read-only listener prevents command submission but is
+not a privacy filter: review logs and previews before exposing them externally. Remove the setting or set it to false and restart Spectro
 Capture to disable the local public-view listener.
 
 ## Camera controls

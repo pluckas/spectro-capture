@@ -117,11 +117,6 @@ sequencer_logic.py
 - FITS file creation and headers.
 - Used by Sequencer and Batch Runner.
 
-exposure.py
-- Exposure helper logic.
-- Camera exposure handling.
-- Timing and wait logic.
-- Used by higher-level sequencing code.
 
 
 -------------------------------------------------
@@ -145,33 +140,38 @@ dependencies/phd2client/guider.py
 Supporting / specialised scripts
 -------------------------------------------------
 
-auto_capture_2.py
-- Experimental or transitional version of Auto Capture.
-- Used during development and testing.
-- Not part of the main execution path.
+scheduler.py
+- Active, hardware-independent hour-angle selection logic used by Batch Runner.
+- Timed-target reservations and waiting are handled in batch_runner.py.
 
-scheduler.py (if present)
-- Experimental target-selection logic.
-- Used to prototype scheduling ideas.
-- Concepts later folded into Batch Runner.
+dome_backend.py
+- Dome backend used by the Windows application.
 
-batch_runner_test.py / test scripts (if present)
-- Ad-hoc testing and validation.
-- Not part of normal operation.
+status_bar.py
+- Shared desktop status display.
 
+gui_viewer.py
+- FITS viewer GUI.
 
--------------------------------------------------
-How to read this list
--------------------------------------------------
+focus_control.py / gui_focus.py
+- Focus-related code present in the repository; not necessarily active GUI paths.
 
-If you want to understand the system:
+list_dependencies.py
+- Dependency inspection utility.
 
-- Start with main.py
-- Then app_context.py and utils.py
-- Then gui_batch.py + batch_runner.py
-- Then sequencer_logic.py and exposure.py
-- Then guiding-related scripts
+web_monitor/
+- server.py: HTTP server, static assets and command dispatch.
+- monitor.py: shared monitoring state, logs, images and snapshots.
+- telemetry.py: system telemetry.
+- index.html / style.css: browser layout and styling.
+- app.js, dom.js, navigation.js: browser application and interface helpers.
+- batch.js, commands.js, hardware.js, guiding.js, calibration.js,
+  system-status.js: browser feature modules.
+- main.py starts the optional LAN control and read-only listeners.
 
-Everything else supports those paths.
+archived/
+- Historical scripts, including exposure.py; not the active root-level
+  application modules.
 
-End.
+Start with main.py, app_context.py and utils.py, then gui_batch.py,
+batch_runner.py, scheduler.py and sequencer_logic.py.
