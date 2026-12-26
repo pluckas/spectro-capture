@@ -111,13 +111,13 @@ Example attribution:
 
 ## Project Status
 
-This project is under active development.
+Spectro Capture continues to be actively developed through its use in an operational spectroscopy observatory.
 
-The codebase reflects a working, evolving system and may change without notice.
-Stability, interfaces, and internal structure should not be considered fixed at
-this stage.
+In December 2026, the author's observatory migrated from Windows to Debian Linux. Ongoing development and operational testing are now undertaken under Linux.
 
-Spectro Capture is provided as Python source code rather than as a packaged installer. Python dependency and environment information is provided in the `docs` folder..
+This repository contains the Windows version of Spectro Capture. While future improvements may be incorporated into the Windows codebase, the author no longer has a Windows-based observatory environment in which to test and validate these changes.
+
+Spectro Capture is provided as Python source code rather than as a packaged installer. Python dependency and environment information is provided in the `docs` folder.
 
 ---
 
